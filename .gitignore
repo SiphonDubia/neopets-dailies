@@ -1,0 +1,22 @@
+# old auto-login file from v1.1-1.2 - kept ignored 
+login.env
+*.env
+
+# personal progress + failure screenshots 
+NEO/
+neo_logs/
+neo_done.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
