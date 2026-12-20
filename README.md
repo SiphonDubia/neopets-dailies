@@ -33,7 +33,7 @@ Neopian date 2026-12-15 - 22 dailies
 Requires Python 3.10+ and Google Chrome.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/neopets-dailies.git
+git clone https://github.com/SiphonDubia/neopets-dailies.git
 cd neopets-dailies
 pip install -r requirements.txt
 ```
@@ -43,9 +43,10 @@ Selenium downloads the matching ChromeDriver on its own.
 ## Usage
 
 ```bash
+python run.py                               # same as python -m neodailies
 python -m neodailies                        # log in, then collect everything left today
 python -m neodailies --list                 # what's on/off and done today
-python -m neodailies --only jelly omelette  # just some dailies (matche the name)
+python -m neodailies --only jelly omelette  # just some dailies (match the name)
 python -m neodailies --force                # attempt to redo ones already collected today
 python -m neodailies --data-dir D:\NEO      # keep progress somewhere else (default: ./NEO)
 ```
@@ -56,9 +57,9 @@ python -m neodailies --data-dir D:\NEO      # keep progress somewhere else (defa
 |---|---|
 | [`dailies.py`](neodailies/dailies.py) | The list of dailies and how to collect each one |
 | [`browser.py`](neodailies/browser.py) | Chrome: launching, finding and clicking buttons |
-| [`credentials.py`](neodailies/credentials.py) | Reads the optional saved login from `login.env` |
 | [`runner.py`](neodailies/runner.py) | Collects one daily, then loops through the list |
 | [`state.py`](neodailies/state.py) | Saves what's been done today, reset by Neopian date |
+| [`cli.py`](neodailies/cli.py) | Command-line options |
 
 
 **Finding buttons.** Neopets pages differ a lot, so each daily lists *alternatives*, and the first one found is clicked:
@@ -97,4 +98,6 @@ Inspired by [SunnyNeo's dailies list](https://www.sunnyneo.com/dailies.php).
 ## License
 
 [MIT](LICENSE)
+
+
 
